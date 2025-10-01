@@ -1,8 +1,20 @@
+import photosnap from '../public/images/photosnap.png';
+import manage from '../public/images/manage.jpeg';
+import account from '../public/images/account.png';
+import myhome from '../public/images/myhome.jpeg';
+import loopstudios from '../public/images/loop-studios.jpeg';  
+import faceit from '../public/images/faceit.png';
+import shortly from '../public/images/shortly.png';
+import insure from '../public/images/insure.jpeg';
+import eyecamco from '../public/images/eyecam-co.jpeg';
+import theairfiltercompany from '../public/images/the-air-filter-company.jpeg';
+export default
+
 [{
     "id": 1,
     "title": "Senior Frontend Developer",
     "company": "Photosnap",
-    "logo": ".public/images/photosnap.png",
+    "logo": photosnap,
     "new": true,
     "featured": true,
     "role": "Frontend",
@@ -18,7 +30,7 @@
     "id": 2,
     "title": "Fullstack Developer",
     "company": "Manage",
-    "logo": ".public/images/manage.jpeg",
+    "logo": manage,
     "new": true,
     "featured": true,
     "role": "Fullstack",
@@ -33,7 +45,7 @@
     "id": 3,
     "title": "Junior Frontend Developer",
     "company": "Account",
-    "logo": ".public/images/account.png",
+    "logo": account,
     "new": true,
     "featured": false,
     "role": "Frontend",
@@ -47,7 +59,7 @@
     "id": 4,
     "title": "Junior Frontend Developer",
     "company": "MyHome",
-    "logo": "./images/myhome.jpeg",
+    "logo": myhome,
     "new": false,
     "featured": false,
     "role": "Frontend",
@@ -61,7 +73,7 @@
     "id": 5,
     "title": "Junior Frontend Developer",
     "company": "Loop Studios",
-    "logo": "./images/loop-studios.jpeg",
+    "logo": loopstudios,
     "new": false,
     "featured": false,
     "role": "Frontend",
@@ -75,7 +87,7 @@
     "id": 6,
     "title": "Software Engineer",
     "company": "FaceIt",
-    "logo": "./images/faceit.png",
+    "logo": faceit,
     "new": false,
     "featured": false,
     "role": "Fullstack",
@@ -89,7 +101,7 @@
     "id": 7,
     "title": "Junior Backend Developer",
     "company": "Shortly",
-    "logo": "./images/shortly.png",
+    "logo": shortly,
     "new": false,
     "featured": false,
     "role": "Backend",
@@ -103,7 +115,7 @@
     "id": 8,
     "title": "Junior Frontend Developer",
     "company": "Insure",
-    "logo": "./images/insure.jpeg",
+    "logo": insure,
     "new": false,
     "featured": false,
     "role": "Frontend",
@@ -117,7 +129,7 @@
     "id": 9,
     "title": 	"Junior Frontend Developer",
     "company": 	"Eyecam Co.",
-    "logo": "./images/eyecam-co.jpeg",
+    "logo": eyecamco,
     "new": false,
     "featured": false,
     "role": 	"Frontend",
@@ -131,7 +143,7 @@
     "id": 10,
     "title": 	"Fullstack Developer",
     "company": 	"The Air Filter Company",
-    "logo": "./images/the-air-filter-company.jpeg",
+    "logo": theairfiltercompany,
     "new": false,
     "featured": false,
     "role": 	"Fullstack",
